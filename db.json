@@ -1,0 +1,1168 @@
+{
+  "quizzes": [
+    {
+      "name": "Opći kviz #1",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Glavni grad Hrvatske?",
+          "answer": "Zagreb"
+        },
+        {
+          "id": 2,
+          "question": "2 + 2?",
+          "answer": "4"
+        },
+        {
+          "id": 3,
+          "question": "Koja je najveća planeta Sunčevog sustava?",
+          "answer": "Jupiter"
+        },
+        {
+          "id": 4,
+          "question": "Koliko minuta ima jedan sat?",
+          "answer": "60"
+        },
+        {
+          "id": 5,
+          "question": "Koje je kemijsko oznaka za vodu?",
+          "answer": "H₂O"
+        },
+        {
+          "id": 12,
+          "question": "Najduža rijeka na svijetu?",
+          "answer": "Nil"
+        },
+        {
+          "id": 13,
+          "question": "Koja država ima najviše stanovnika?",
+          "answer": "Indija"
+        },
+        {
+          "id": 14,
+          "question": "Koji je glavni grad Japana?",
+          "answer": "Tokio"
+        },
+        {
+          "id": 15,
+          "question": "Na kojem kontinentu se nalazi Sahara?",
+          "answer": "Afrika"
+        },
+        {
+          "id": 16,
+          "question": "Koji ocean je najveći?",
+          "answer": "Tihi ocean"
+        },
+        {
+          "id": 24,
+          "question": "Koja je godina pada Berlinskog zida?",
+          "answer": "1989"
+        },
+        {
+          "id": 26,
+          "question": "Koliko kontinenata postoji na Zemlji?",
+          "answer": "7"
+        },
+        {
+          "id": 33,
+          "question": "Kako se zove proces pretvaranja vode u paru?",
+          "answer": "Isparavanje"
+        },
+        {
+          "id": 41,
+          "question": "Kako se zove mjerna jedinica za električnu struju?",
+          "answer": "Amper"
+        },
+        {
+          "id": 44,
+          "question": "Kako se zove znanost o vremenu?",
+          "answer": "Meteorologija"
+        },
+        {
+          "id": 61,
+          "question": "Kako se zvao pjevač grupe Queen?",
+          "answer": "Freddy Mercury"
+        }
+      ],
+      "id": "1"
+    },
+    {
+      "name": "Film i TV kviz",
+      "questions": [
+        {
+          "id": 6,
+          "question": "Kako se zove glavni lik u filmu Matrix?",
+          "answer": "Neo"
+        },
+        {
+          "id": 7,
+          "question": "Koji film je osvojio Oscar za najbolji film 1994. godine?",
+          "answer": "Forrest Gump"
+        },
+        {
+          "id": 8,
+          "question": "Kako se zove serija o kemijskom profesoru koji postaje narkobos?",
+          "answer": "Breaking Bad"
+        },
+        {
+          "id": 9,
+          "question": "Tko je režirao film Inception?",
+          "answer": "Christopher Nolan"
+        },
+        {
+          "id": 10,
+          "question": "U kojem gradu se odvija radnja serije Friends?",
+          "answer": "New York"
+        },
+        {
+          "id": 11,
+          "question": "Kako se zove hobit kojeg glumi Elijah Wood?",
+          "answer": "Frodo Baggins"
+        },
+        {
+          "id": 28,
+          "question": "Kako se zove autor Harry Pottera?",
+          "answer": "J. K. Rowling"
+        },
+        {
+          "id": 71,
+          "question": "Kako se zove park u kojem se odvija film Jurassic Park?",
+          "answer": "Isla Nublar"
+        },
+        {
+          "id": 72,
+          "question": "Koji glumac glumi Jacka u filmu Titanic?",
+          "answer": "Leonardo DiCaprio"
+        },
+        {
+          "id": 73,
+          "question": "Kako se zove serija o kraljevstvu Westeros?",
+          "answer": "Game of Thrones"
+        },
+        {
+          "id": 74,
+          "question": "Koji je superheroj poznat kao Dark Knight?",
+          "answer": "Batman"
+        },
+        {
+          "id": 75,
+          "question": "Kako se zove animirani film o igračkama koje ožive?",
+          "answer": "Toy Story"
+        },
+        {
+          "id": 76,
+          "question": "Koja serija prati život Michaela Scotta?",
+          "answer": "The Office"
+        },
+        {
+          "id": 77,
+          "question": "Kako se zove glavni negativac u filmu Avengers: Infinity War?",
+          "answer": "Thanos"
+        },
+        {
+          "id": 78,
+          "question": "Koji film govori o snovima unutar snova?",
+          "answer": "Inception"
+        },
+        {
+          "id": 79,
+          "question": "Kako se zove škola čarobnjaka koju pohađa Harry Potter?",
+          "answer": "Hogwarts"
+        },
+        {
+          "id": 80,
+          "question": "Koji glumac tumači Iron Mana?",
+          "answer": "Robert Downey Jr."
+        },
+        {
+          "id": 81,
+          "question": "Kako se zove serija o zombijima nakon apokalipse?",
+          "answer": "The Walking Dead"
+        },
+        {
+          "id": 82,
+          "question": "Koji film prati život Jokera u Gothamu?",
+          "answer": "Joker"
+        },
+        {
+          "id": 83,
+          "question": "Kako se zove brod u filmu Pirati s Kariba?",
+          "answer": "Crni biser"
+        },
+        {
+          "id": 84,
+          "question": "Koja serija govori o sudbini djece s posebnim moćima?",
+          "answer": "Stranger Things"
+        },
+        {
+          "id": 85,
+          "question": "Kako se zove lav u filmu Kralj lavova?",
+          "answer": "Simba"
+        }
+      ],
+      "id": "2"
+    },
+    {
+      "name": "Geografija svijeta",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Glavni grad Hrvatske?",
+          "answer": "Zagreb"
+        },
+        {
+          "id": 12,
+          "question": "Najduža rijeka na svijetu?",
+          "answer": "Nil"
+        },
+        {
+          "id": 13,
+          "question": "Koja država ima najviše stanovnika?",
+          "answer": "Indija"
+        },
+        {
+          "id": 14,
+          "question": "Koji je glavni grad Japana?",
+          "answer": "Tokio"
+        },
+        {
+          "id": 15,
+          "question": "Na kojem kontinentu se nalazi Sahara?",
+          "answer": "Afrika"
+        },
+        {
+          "id": 16,
+          "question": "Koji ocean je najveći?",
+          "answer": "Tihi ocean"
+        },
+        {
+          "id": 24,
+          "question": "Koja je godina pada Berlinskog zida?",
+          "answer": "1989"
+        },
+        {
+          "id": 35,
+          "question": "Koji planet je poznat kao Crveni planet?",
+          "answer": "Mars"
+        },
+        {
+          "id": 37,
+          "question": "Koja životinja je simbol Australije?",
+          "answer": "Kengur"
+        },
+        {
+          "id": 38,
+          "question": "Kako se zove najviša planina na svijetu?",
+          "answer": "Mount Everest"
+        },
+        {
+          "id": 39,
+          "question": "Koji se jezik govori u Brazilu?",
+          "answer": "Portugalski"
+        },
+        {
+          "id": 42,
+          "question": "Koji je najpoznatiji toranj u Parizu?",
+          "answer": "Eiffelov toranj"
+        },
+        {
+          "id": 48,
+          "question": "Koji je glavni izvor energije za Zemlju?",
+          "answer": "Sunce"
+        },
+        {
+          "id": 50,
+          "question": "Koja zemlja ima oblik čizme?",
+          "answer": "Italija"
+        },
+        {
+          "id": 51,
+          "question": "Koliko dana ima prijestupna godina?",
+          "answer": "366"
+        },
+        {
+          "id": 55,
+          "question": "Koji grad je poznat kao Vječni grad?",
+          "answer": "Rim"
+        },
+        {
+          "id": 59,
+          "question": "Koji je najveći otok na svijetu?",
+          "answer": "Grenland"
+        },
+        {
+          "id": 61,
+          "question": "Koja je najhladnija planeta Sunčevog sustava?",
+          "answer": "Uran"
+        },
+        {
+          "id": 62,
+          "question": "Kako se zove najveća pustinja na svijetu?",
+          "answer": "Antarktika"
+        },
+        {
+          "id": 65,
+          "question": "Koji je glavni grad Kanade?",
+          "answer": "Ottawa"
+        },
+        {
+          "id": 70,
+          "question": "Kako se zove najdublje mjesto u oceanima?",
+          "answer": "Marijanska brazda"
+        }
+      ],
+      "id": "3"
+    },
+    {
+      "name": "IT & programiranje",
+      "questions": [
+        {
+          "id": 17,
+          "question": "Što znači HTML?",
+          "answer": "HyperText Markup Language"
+        },
+        {
+          "id": 18,
+          "question": "Koji jezik se koristi za stiliziranje web stranica?",
+          "answer": "CSS"
+        },
+        {
+          "id": 19,
+          "question": "Što znači API?",
+          "answer": "Application Programming Interface"
+        },
+        {
+          "id": 20,
+          "question": "Koji JavaScript framework je razvio Facebook?",
+          "answer": "React"
+        },
+        {
+          "id": 21,
+          "question": "Što znači SQL?",
+          "answer": "Structured Query Language"
+        },
+        {
+          "id": 22,
+          "question": "Koja je svrha Git-a?",
+          "answer": "Verzioniranje koda"
+        },
+        {
+          "id": 23,
+          "question": "Koji je najčešći HTTP status za uspješan request?",
+          "answer": "200"
+        },
+        {
+          "id": 100,
+          "question": "Koja je osnovna svrha frameworka?",
+          "answer": "Ubrzava razvoj aplikacija"
+        },
+        {
+          "id": 99,
+          "question": "Kako se zove format podataka često korišten u API-jima?",
+          "answer": "JSON"
+        },
+        {
+          "id": 98,
+          "question": "Koji SQL upit se koristi za dodavanje podataka?",
+          "answer": "INSERT"
+        },
+        {
+          "id": 97,
+          "question": "Što znači CPU?",
+          "answer": "Central Processing Unit"
+        },
+        {
+          "id": 96,
+          "question": "Koji port se standardno koristi za HTTPS?",
+          "answer": "443"
+        },
+        {
+          "id": 95,
+          "question": "Kako se zove JavaScript objekt za rad s datumom i vremenom?",
+          "answer": "Date"
+        },
+        {
+          "id": 94,
+          "question": "Koja naredba u Git-u služi za preuzimanje promjena s repozitorija?",
+          "answer": "git pull"
+        },
+        {
+          "id": 93,
+          "question": "Kako se zove struktura podataka koja radi po principu LIFO?",
+          "answer": "Stack"
+        },
+        {
+          "id": 92,
+          "question": "Koji HTTP metod se koristi za dohvat podataka?",
+          "answer": "GET"
+        },
+        {
+          "id": 91,
+          "question": "Što znači CSS skraćenica?",
+          "answer": "Cascading Style Sheets"
+        },
+        {
+          "id": 3002374,
+          "question": "Neko novo pitanje 4",
+          "answer": "Neko novo pitanje 4"
+        }
+      ],
+      "id": "4"
+    },
+    {
+      "name": "Rejdov mix kviz znanja",
+      "questions": [
+        {
+          "id": "3",
+          "question": "Koja je najveća planeta Sunčevog sustava?",
+          "answer": "Jupiter"
+        },
+        {
+          "id": "8",
+          "question": "Kako se zove serija o kemijskom profesoru koji postaje narkobos?",
+          "answer": "Breaking Bad"
+        },
+        {
+          "id": 61,
+          "question": "Kako se zvao pjevač grupe Queen?",
+          "answer": "Freddy Mercury"
+        },
+        {
+          "id": "11",
+          "question": "Kako se zove hobit kojeg glumi Elijah Wood?",
+          "answer": "Frodo Baggins"
+        },
+        {
+          "id": "24",
+          "question": "Koja je godina pada Berlinskog zida?",
+          "answer": "1989"
+        },
+        {
+          "id": "26",
+          "question": "Koliko kontinenata postoji na Zemlji?",
+          "answer": "7"
+        },
+        {
+          "id": "29",
+          "question": "Koji je glavni sastojak guacamole umaka?",
+          "answer": "Avokado"
+        },
+        {
+          "id": "33",
+          "question": "Kako se zove proces pretvaranja vode u paru?",
+          "answer": "Isparavanje"
+        },
+        {
+          "id": "37",
+          "question": "Koja životinja je simbol Australije?",
+          "answer": "Kengur"
+        },
+        {
+          "id": "41",
+          "question": "Kako se zove mjerna jedinica za električnu struju?",
+          "answer": "Amper"
+        },
+        {
+          "id": "44",
+          "question": "Kako se zove znanost o vremenu?",
+          "answer": "Meteorologija"
+        },
+        {
+          "id": 7,
+          "question": "Koji film je osvojio Oscar za najbolji film 1994. godine?",
+          "answer": "Forrest Gump"
+        },
+        {
+          "id": 13,
+          "question": "Koja država ima najviše stanovnika?",
+          "answer": "Indija"
+        },
+        {
+          "id": 17,
+          "question": "Što znači HTML?",
+          "answer": "HyperText Markup Language"
+        },
+        {
+          "id": 30,
+          "question": "Koliko stranica ima trokut?",
+          "answer": "3"
+        },
+        {
+          "id": 31,
+          "question": "Koja država je poznata po piramidama u Gizi?",
+          "answer": "Egipat"
+        },
+        {
+          "id": 40,
+          "question": "Koji organ pumpa krv kroz tijelo?",
+          "answer": "Srce"
+        },
+        {
+          "id": 48,
+          "question": "Koji je glavni izvor energije za Zemlju?",
+          "answer": "Sunce"
+        },
+        {
+          "id": 47,
+          "question": "Koliko nogu ima pauk?",
+          "answer": "8"
+        },
+        {
+          "id": 46,
+          "question": "Koji instrument ima tipke, žice i pedale?",
+          "answer": "Klavir"
+        },
+        {
+          "id": 45,
+          "question": "Koja boja nastaje miješanjem plave i žute?",
+          "answer": "Zelena"
+        },
+        {
+          "id": 54,
+          "question": "Kako se zove uređaj za mjerenje temperature?",
+          "answer": "Termometar"
+        }
+      ],
+      "id": "3616"
+    },
+    {
+      "id": "1c26",
+      "name": "Rejdov pub kviz #8",
+      "questions": [
+        {
+          "id": 4,
+          "question": "Koliko minuta ima jedan sat?",
+          "answer": "60"
+        },
+        {
+          "id": 9,
+          "question": "Tko je režirao film Inception?",
+          "answer": "Christopher Nolan"
+        },
+        {
+          "id": 13,
+          "question": "Koja država ima najviše stanovnika?",
+          "answer": "Indija"
+        },
+        {
+          "id": 17,
+          "question": "Što znači HTML?",
+          "answer": "HyperText Markup Language"
+        },
+        {
+          "id": 21,
+          "question": "Što znači SQL?",
+          "answer": "Structured Query Language"
+        },
+        {
+          "id": 26,
+          "question": "Koliko kontinenata postoji na Zemlji?",
+          "answer": "7"
+        },
+        {
+          "id": 27,
+          "question": "Koji je najveći sisavac na svijetu?",
+          "answer": "Plavi kit"
+        },
+        {
+          "id": 32,
+          "question": "Koji sport se igra na Wimbledonu?",
+          "answer": "Tenis"
+        },
+        {
+          "id": 33,
+          "question": "Kako se zove proces pretvaranja vode u paru?",
+          "answer": "Isparavanje"
+        },
+        {
+          "id": 38,
+          "question": "Kako se zove najviša planina na svijetu?",
+          "answer": "Mount Everest"
+        },
+        {
+          "id": 39,
+          "question": "Koji se jezik govori u Brazilu?",
+          "answer": "Portugalski"
+        },
+        {
+          "id": 45,
+          "question": "Koja boja nastaje miješanjem plave i žute?",
+          "answer": "Zelena"
+        },
+        {
+          "id": 48,
+          "question": "Koji je glavni izvor energije za Zemlju?",
+          "answer": "Sunce"
+        },
+        {
+          "id": 49,
+          "question": "Koji je najveći unutarnji organ u ljudskom tijelu?",
+          "answer": "Jetra"
+        },
+        {
+          "id": 54,
+          "question": "Kako se zove uređaj za mjerenje temperature?",
+          "answer": "Termometar"
+        },
+        {
+          "id": 3900000,
+          "question": "Novo pitanje za provjeru ID",
+          "answer": "Novi odgovor za provjeru ID"
+        }
+      ]
+    },
+    {
+      "name": "Novi Rejdov test kviz",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Glavni grad Hrvatske?",
+          "answer": "Zagreb"
+        },
+        {
+          "id": 2,
+          "question": "2 + 2?",
+          "answer": "4"
+        },
+        {
+          "id": 3,
+          "question": "Koja je najveća planeta Sunčevog sustava?",
+          "answer": "Jupiter"
+        },
+        {
+          "id": 2999577,
+          "question": "Novo bas novo test pitanje",
+          "answer": "Novi bas novi test odgovor"
+        }
+      ],
+      "id": "7b29"
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "question": "Glavni grad Hrvatske?",
+      "answer": "Zagreb"
+    },
+    {
+      "id": "2",
+      "question": "2 + 2?",
+      "answer": "4"
+    },
+    {
+      "id": "3",
+      "question": "Koja je najveća planeta Sunčevog sustava?",
+      "answer": "Jupiter"
+    },
+    {
+      "id": "4",
+      "question": "Koliko minuta ima jedan sat?",
+      "answer": "60"
+    },
+    {
+      "id": "5",
+      "question": "Koje je kemijsko oznaka za vodu?",
+      "answer": "H₂O"
+    },
+    {
+      "id": "6",
+      "question": "Kako se zove glavni lik u filmu Matrix?",
+      "answer": "Neo"
+    },
+    {
+      "id": "7",
+      "question": "Koji film je osvojio Oscar za najbolji film 1994. godine?",
+      "answer": "Forrest Gump"
+    },
+    {
+      "id": "8",
+      "question": "Kako se zove serija o kemijskom profesoru koji postaje narkobos?",
+      "answer": "Breaking Bad"
+    },
+    {
+      "id": "9",
+      "question": "Tko je režirao film Inception?",
+      "answer": "Christopher Nolan"
+    },
+    {
+      "id": "10",
+      "question": "U kojem gradu se odvija radnja serije Friends?",
+      "answer": "New York"
+    },
+    {
+      "id": "11",
+      "question": "Kako se zove hobit kojeg glumi Elijah Wood?",
+      "answer": "Frodo Baggins"
+    },
+    {
+      "id": "12",
+      "question": "Najduža rijeka na svijetu?",
+      "answer": "Nil"
+    },
+    {
+      "id": "13",
+      "question": "Koja država ima najviše stanovnika?",
+      "answer": "Indija"
+    },
+    {
+      "id": "14",
+      "question": "Koji je glavni grad Japana?",
+      "answer": "Tokio"
+    },
+    {
+      "id": "15",
+      "question": "Na kojem kontinentu se nalazi Sahara?",
+      "answer": "Afrika"
+    },
+    {
+      "id": "16",
+      "question": "Koji ocean je najveći?",
+      "answer": "Tihi ocean"
+    },
+    {
+      "id": "17",
+      "question": "Što znači HTML?",
+      "answer": "HyperText Markup Language"
+    },
+    {
+      "id": "18",
+      "question": "Koji jezik se koristi za stiliziranje web stranica?",
+      "answer": "CSS"
+    },
+    {
+      "id": "19",
+      "question": "Što znači API?",
+      "answer": "Application Programming Interface"
+    },
+    {
+      "id": "20",
+      "question": "Koji JavaScript framework je razvio Facebook?",
+      "answer": "React"
+    },
+    {
+      "id": "21",
+      "question": "Što znači SQL?",
+      "answer": "Structured Query Language"
+    },
+    {
+      "id": "22",
+      "question": "Koja je svrha Git-a?",
+      "answer": "Verzioniranje koda"
+    },
+    {
+      "id": "23",
+      "question": "Koji je najčešći HTTP status za uspješan request?",
+      "answer": "200"
+    },
+    {
+      "id": "24",
+      "question": "Koja je godina pada Berlinskog zida?",
+      "answer": "1989"
+    },
+    {
+      "id": "25",
+      "question": "Koji metal ima kemijski simbol Fe?",
+      "answer": "Željezo"
+    },
+    {
+      "id": "26",
+      "question": "Koliko kontinenata postoji na Zemlji?",
+      "answer": "7"
+    },
+    {
+      "id": "27",
+      "question": "Koji je najveći sisavac na svijetu?",
+      "answer": "Plavi kit"
+    },
+    {
+      "id": "28",
+      "question": "Kako se zove autor Harry Pottera?",
+      "answer": "J. K. Rowling"
+    },
+    {
+      "id": "29",
+      "question": "Koji je glavni sastojak guacamole umaka?",
+      "answer": "Avokado"
+    },
+    {
+      "id": "30",
+      "question": "Koliko stranica ima trokut?",
+      "answer": "3"
+    },
+    {
+      "id": "31",
+      "question": "Koja država je poznata po piramidama u Gizi?",
+      "answer": "Egipat"
+    },
+    {
+      "id": "32",
+      "question": "Koji sport se igra na Wimbledonu?",
+      "answer": "Tenis"
+    },
+    {
+      "id": "33",
+      "question": "Kako se zove proces pretvaranja vode u paru?",
+      "answer": "Isparavanje"
+    },
+    {
+      "id": "34",
+      "question": "Koja je valuta Japana?",
+      "answer": "Jen"
+    },
+    {
+      "id": "35",
+      "question": "Koji planet je poznat kao Crveni planet?",
+      "answer": "Mars"
+    },
+    {
+      "id": "36",
+      "question": "Koliko ima slova u hrvatskoj abecedi?",
+      "answer": "30"
+    },
+    {
+      "id": "37",
+      "question": "Koja životinja je simbol Australije?",
+      "answer": "Kengur"
+    },
+    {
+      "id": "38",
+      "question": "Kako se zove najviša planina na svijetu?",
+      "answer": "Mount Everest"
+    },
+    {
+      "id": "39",
+      "question": "Koji se jezik govori u Brazilu?",
+      "answer": "Portugalski"
+    },
+    {
+      "id": "40",
+      "question": "Koji organ pumpa krv kroz tijelo?",
+      "answer": "Srce"
+    },
+    {
+      "id": "41",
+      "question": "Kako se zove mjerna jedinica za električnu struju?",
+      "answer": "Amper"
+    },
+    {
+      "id": "42",
+      "question": "Koji je najpoznatiji toranj u Parizu?",
+      "answer": "Eiffelov toranj"
+    },
+    {
+      "id": "43",
+      "question": "Koji dan dolazi nakon srijede?",
+      "answer": "Četvrtak"
+    },
+    {
+      "id": "44",
+      "question": "Kako se zove znanost o vremenu?",
+      "answer": "Meteorologija"
+    },
+    {
+      "id": "45",
+      "question": "Koja boja nastaje miješanjem plave i žute?",
+      "answer": "Zelena"
+    },
+    {
+      "id": "46",
+      "question": "Koji instrument ima tipke, žice i pedale?",
+      "answer": "Klavir"
+    },
+    {
+      "id": "47",
+      "question": "Koliko nogu ima pauk?",
+      "answer": "8"
+    },
+    {
+      "id": "48",
+      "question": "Koji je glavni izvor energije za Zemlju?",
+      "answer": "Sunce"
+    },
+    {
+      "id": "49",
+      "question": "Koji je najveći unutarnji organ u ljudskom tijelu?",
+      "answer": "Jetra"
+    },
+    {
+      "id": "50",
+      "question": "Koja zemlja ima oblik čizme?",
+      "answer": "Italija"
+    },
+    {
+      "id": "51",
+      "question": "Koliko dana ima prijestupna godina?",
+      "answer": "366"
+    },
+    {
+      "id": "52",
+      "question": "Koji je najbrži kopneni sisavac?",
+      "answer": "Gepard"
+    },
+    {
+      "id": "53",
+      "question": "Koji je glavni sastojak stakla?",
+      "answer": "Pijesak"
+    },
+    {
+      "id": "54",
+      "question": "Kako se zove uređaj za mjerenje temperature?",
+      "answer": "Termometar"
+    },
+    {
+      "id": "55",
+      "question": "Koji grad je poznat kao Vječni grad?",
+      "answer": "Rim"
+    },
+    {
+      "id": "56",
+      "question": "Koliko mjeseci ima 31 dan?",
+      "answer": "7"
+    },
+    {
+      "id": "57",
+      "question": "Koja je najtvrđa prirodna tvar?",
+      "answer": "Dijamant"
+    },
+    {
+      "id": "58",
+      "question": "Kako se zove proces disanja kod biljaka?",
+      "answer": "Fotosinteza"
+    },
+    {
+      "id": "59",
+      "question": "Koji je najveći otok na svijetu?",
+      "answer": "Grenland"
+    },
+    {
+      "id": "60",
+      "question": "Koji se broj koristi kao rimska oznaka za deset?",
+      "answer": "X"
+    },
+    {
+      "id": "61",
+      "question": "Koja je najhladnija planeta Sunčevog sustava?",
+      "answer": "Uran"
+    },
+    {
+      "id": "62",
+      "question": "Kako se zove najveća pustinja na svijetu?",
+      "answer": "Antarktika"
+    },
+    {
+      "id": "63",
+      "question": "Koja krvna grupa je univerzalni donor?",
+      "answer": "0-"
+    },
+    {
+      "id": "64",
+      "question": "Koliko zuba ima odrasla osoba?",
+      "answer": "32"
+    },
+    {
+      "id": "65",
+      "question": "Koji je glavni grad Kanade?",
+      "answer": "Ottawa"
+    },
+    {
+      "id": "66",
+      "question": "Koja životinja može spavati stojeći?",
+      "answer": "Konj"
+    },
+    {
+      "id": "67",
+      "question": "Kako se zove mjera za jačinu potresa?",
+      "answer": "Richterova ljestvica"
+    },
+    {
+      "id": "68",
+      "question": "Koji metal je tekući na sobnoj temperaturi?",
+      "answer": "Živa"
+    },
+    {
+      "id": "69",
+      "question": "Koja država je izmislila papir?",
+      "answer": "Kina"
+    },
+    {
+      "id": "70",
+      "question": "Kako se zove najdublje mjesto u oceanima?",
+      "answer": "Marijanska brazda"
+    },
+    {
+      "id": "71",
+      "question": "Kako se zove park u kojem se odvija film Jurassic Park?",
+      "answer": "Isla Nublar"
+    },
+    {
+      "id": "72",
+      "question": "Koji glumac glumi Jacka u filmu Titanic?",
+      "answer": "Leonardo DiCaprio"
+    },
+    {
+      "id": "73",
+      "question": "Kako se zove serija o kraljevstvu Westeros?",
+      "answer": "Game of Thrones"
+    },
+    {
+      "id": "74",
+      "question": "Koji je superheroj poznat kao Dark Knight?",
+      "answer": "Batman"
+    },
+    {
+      "id": "75",
+      "question": "Kako se zove animirani film o igračkama koje ožive?",
+      "answer": "Toy Story"
+    },
+    {
+      "id": "76",
+      "question": "Koja serija prati život Michaela Scotta?",
+      "answer": "The Office"
+    },
+    {
+      "id": "77",
+      "question": "Kako se zove glavni negativac u filmu Avengers: Infinity War?",
+      "answer": "Thanos"
+    },
+    {
+      "id": "78",
+      "question": "Koji film govori o snovima unutar snova?",
+      "answer": "Inception"
+    },
+    {
+      "id": "79",
+      "question": "Kako se zove škola čarobnjaka koju pohađa Harry Potter?",
+      "answer": "Hogwarts"
+    },
+    {
+      "id": "80",
+      "question": "Koji glumac tumači Iron Mana?",
+      "answer": "Robert Downey Jr."
+    },
+    {
+      "id": "81",
+      "question": "Kako se zove serija o zombijima nakon apokalipse?",
+      "answer": "The Walking Dead"
+    },
+    {
+      "id": "82",
+      "question": "Koji film prati život Jokera u Gothamu?",
+      "answer": "Joker"
+    },
+    {
+      "id": "83",
+      "question": "Kako se zove brod u filmu Pirati s Kariba?",
+      "answer": "Crni biser"
+    },
+    {
+      "id": "84",
+      "question": "Koja serija govori o sudbini djece s posebnim moćima?",
+      "answer": "Stranger Things"
+    },
+    {
+      "id": "85",
+      "question": "Kako se zove lav u filmu Kralj lavova?",
+      "answer": "Simba"
+    },
+    {
+      "id": "86",
+      "question": "Koji film prati borbu robota i čudovišta?",
+      "answer": "Pacific Rim"
+    },
+    {
+      "id": "87",
+      "question": "Kako se zove detektiv u seriji Sherlock?",
+      "answer": "Sherlock Holmes"
+    },
+    {
+      "id": "88",
+      "question": "Koji film govori o životu glazbenika Freddieja Mercuryja?",
+      "answer": "Bohemian Rhapsody"
+    },
+    {
+      "id": "89",
+      "question": "Kako se zove serija o vikinškom ratniku Ragnar Lothbroku?",
+      "answer": "Vikings"
+    },
+    {
+      "id": "90",
+      "question": "Koji film prikazuje borbu ljudi protiv vanzemaljaca na Zemlji?",
+      "answer": "Independence Day"
+    },
+    {
+      "id": "91",
+      "question": "Što znači CSS skraćenica?",
+      "answer": "Cascading Style Sheets"
+    },
+    {
+      "id": "92",
+      "question": "Koji HTTP metod se koristi za dohvat podataka?",
+      "answer": "GET"
+    },
+    {
+      "id": "93",
+      "question": "Kako se zove struktura podataka koja radi po principu LIFO?",
+      "answer": "Stack"
+    },
+    {
+      "id": "94",
+      "question": "Koja naredba u Git-u služi za preuzimanje promjena s repozitorija?",
+      "answer": "git pull"
+    },
+    {
+      "id": "95",
+      "question": "Kako se zove JavaScript objekt za rad s datumom i vremenom?",
+      "answer": "Date"
+    },
+    {
+      "id": "96",
+      "question": "Koji port se standardno koristi za HTTPS?",
+      "answer": "443"
+    },
+    {
+      "id": "97",
+      "question": "Što znači CPU?",
+      "answer": "Central Processing Unit"
+    },
+    {
+      "id": "98",
+      "question": "Koji SQL upit se koristi za dodavanje podataka?",
+      "answer": "INSERT"
+    },
+    {
+      "id": "99",
+      "question": "Kako se zove format podataka često korišten u API-jima?",
+      "answer": "JSON"
+    },
+    {
+      "id": "100",
+      "question": "Koja je osnovna svrha frameworka?",
+      "answer": "Ubrzava razvoj aplikacija"
+    },
+    {
+      "id": "c4b7",
+      "question": "Neko novo pitanje 4",
+      "answer": "Neko novo pitanje 4"
+    },
+    {
+      "id": "39e5",
+      "question": "Novo pitanje za provjeru ID",
+      "answer": "Novi odgovor za provjeru ID"
+    },
+    {
+      "id": "382e",
+      "question": "Novo pitanje za provjeru ID",
+      "answer": "Novi odgovor za provjeru ID"
+    },
+    {
+      "id": "81fb",
+      "question": "Novo test",
+      "answer": "Novi odgovor test"
+    },
+    {
+      "id": "c1e0",
+      "question": "Novo bas novo test pitanje",
+      "answer": "Novi bas novi test odgovor"
+    }
+  ]
+}
